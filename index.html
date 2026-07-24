@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berlin Art Office — Contemporary Art, Berlin &amp; Beijing</title>
+<meta name="description" content="Berlin Art Office connects artists, collectors, students and institutions across the Chinese and European art worlds.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">Berlin Art Office</a>
+    <nav class="navlinks">
+      <a href="about.html">About</a>
+      <a href="artists.html">Artists</a>
+      <a href="collections.html">Collections</a>
+      <a href="programmes.html">Programmes</a>
+      <a href="advisory.html">Advisory</a>
+      <a href="contact.html">Contact</a>
+      <a href="index-zh.html" class="lang-toggle">中文</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Contemporary Art · Berlin — Beijing</span>
+    <h1>Crossing into <em>contemporary art.</em></h1>
+    <p class="lede">Berlin Art Office connects artists, collectors, students and institutions across the Chinese and European art worlds — from the first studio visit to international exhibitions, cultural programmes and long-term collaborations.</p>
+    <a class="btn solid" href="contact.html">Start a conversation →</a>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap section-head">
+    <div>
+      <span class="eyebrow">About</span>
+      <h2>An international <em>art office.</em></h2>
+    </div>
+    <div class="prose">
+      <p>Berlin Art Office (BAO) is an international art office based in Berlin and Beijing, dedicated to promoting contemporary art and developing cultural exchange between Europe and Asia.</p>
+      <p class="muted">Through exhibition projects, artist collaborations, advisory services and international programmes, BAO creates connections between artists, institutions, collectors and cultural communities.</p>
+      <a class="btn" href="about.html">About BAO →</a>
+    </div>
+  </div>
+</section>
+
+<section class="soft reveal">
+  <div class="wrap">
+    <div class="checklist">
+      <div class="check-item">
+        <span class="code">Artists</span>
+        <h3>Artists &amp; Collaborations</h3>
+        <p>BAO works with selected artists through exhibitions, studio visits, residency programmes, commissioned projects and international collaborations. <a class="btn" style="margin-top:14px;" href="artists.html">Meet the artists →</a></p>
+      </div>
+      <div class="check-item">
+        <span class="code">Collections</span>
+        <h3>Selected Contemporary Artworks</h3>
+        <p>BAO presents carefully selected artworks and editions by artists connected through exhibitions, residencies and collaborative projects. <a class="btn" style="margin-top:14px;" href="collections.html">Explore collections →</a></p>
+      </div>
+      <div class="check-item">
+        <span class="code">Programmes</span>
+        <h3>International Exchange</h3>
+        <p>BAO develops artist residencies, international study programmes and cultural initiatives connecting artistic communities across Europe and Asia. <a class="btn" style="margin-top:14px;" href="programmes.html">Discover programmes →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Selected Projects</span>
+    <h2 style="margin-bottom:44px;">Recent <em>curatorial work.</em></h2>
+
+    <div class="case">
+      <div class="meta">Shanghai Natural History Museum<br>Shanghai, 2026</div>
+      <div>
+        <h3>Only Tree Knows</h3>
+        <p>A research-driven exhibition exploring forests as complex living systems shaped by ecological relationships, material processes and more-than-human forms of knowledge.</p>
+      </div>
+    </div>
+    <div class="case">
+      <div class="meta">MoCA Suzhou × ZKM<br>Suzhou, 2026</div>
+      <div>
+        <h3>Codes &amp; Canopies</h3>
+        <span class="sub">Art Beyond the Algorithmic Age</span>
+        <p>An international exhibition examining how technology, ecology and material systems are reshaping contemporary experience and artistic perception.</p>
+      </div>
+    </div>
+    <div class="case">
+      <div class="meta">Somerset House, London<br>2019</div>
+      <div>
+        <h3>Beyond Boundaries</h3>
+        <span class="sub">CAFA × Slade</span>
+        <p>An international exhibition bringing together emerging artists from China and the United Kingdom across different artistic and educational contexts.</p>
+      </div>
+    </div>
+
+    <p style="margin-top:46px; font-family: var(--display); font-weight:500; font-size: 19px; color: var(--grey); max-width: 46ch;">BAO creates opportunities for people, artworks and ideas to move across cultural and geographical boundaries.</p>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="footer-grid">
+    <div class="footer-cols">
+      <div>
+        <span>Berlin Art Office</span>
+        <span>Berlin — Beijing</span>
+      </div>
+      <div>
+        <a href="about.html">About</a>
+        <a href="artists.html">Artists</a>
+        <a href="collections.html">Collections</a>
+      </div>
+      <div>
+        <a href="programmes.html">Programmes</a>
+        <a href="advisory.html">Advisory</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div>
+      <span>© <span id="year"></span> Berlin Art Office</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el=> io.observe(el));
+</script>
+</body>
+</html>

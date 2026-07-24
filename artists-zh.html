@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>艺术家 — Berlin Art Office</title>
+<meta name="description" content="BAO 与关注当代文化、社会、技术、生态与材料议题的艺术家展开合作。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index-zh.html" class="logo">Berlin Art Office</a>
+    <nav class="navlinks">
+      <a href="about-zh.html">关于</a>
+      <a href="artists-zh.html" class="active">艺术家</a>
+      <a href="collections-zh.html">藏品</a>
+      <a href="programmes-zh.html">项目</a>
+      <a href="advisory-zh.html">顾问</a>
+      <a href="contact-zh.html">联系</a>
+      <a href="artists.html" class="lang-toggle">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">艺术家</span>
+    <h1>艺术家与<em>合作。</em></h1>
+    <p class="lede">BAO 与关注当代文化、社会、技术、生态与材料议题的艺术家展开合作。我们不完全依赖传统的画廊代理模式,而是通过展览、驻留、工作室拜访、委托创作、国际项目与精选作品呈现,与艺术家建立项目式或长期的合作关系。</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap section-head">
+    <div>
+      <span class="eyebrow">特邀艺术家</span>
+      <h2>因实践而<em>连接。</em></h2>
+    </div>
+    <div class="prose">
+      <p class="muted">这个页面上的艺术家,可能通过展览项目、驻留项目、策展合作、国际交流、作品寄售,或短期/项目式代理与 BAO 建立联系。</p>
+    </div>
+  </div>
+
+  <div class="note-box">
+    <strong>此页面正在建设中。</strong> 一旦展览、驻留与代理协议确认,艺术家专页将陆续在此发布,每个专页将包含简短的个人简介、创作与研究方向、精选作品与展览经历,以及 BAO 在这次合作中的具体角色。
+  </div>
+</section>
+
+<section class="soft reveal">
+  <div class="wrap">
+    <span class="eyebrow">艺术家合作</span>
+    <h2 style="margin-bottom:24px; max-width:24ch;">灵活的<em>合作方式。</em></h2>
+    <ul class="plain">
+      <li>项目式合作</li>
+      <li>展览开发</li>
+      <li>驻留项目参与</li>
+      <li>国际引荐</li>
+      <li>制作支持</li>
+      <li>作品呈现与销售</li>
+      <li>有限区域代理</li>
+    </ul>
+    <p class="prose muted" style="margin-top:26px;">有意与 BAO 合作的艺术家,可通过柏林或北京办公室联系我们,附上简短自我介绍与作品集。</p>
+    <a class="btn solid" href="contact-zh.html">联系 BAO →</a>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="footer-grid">
+    <div class="footer-cols">
+      <div><span>Berlin Art Office</span><span>柏林 — 北京</span></div>
+      <div><a href="about-zh.html">关于</a><a href="artists-zh.html">艺术家</a><a href="collections-zh.html">藏品</a></div>
+      <div><a href="programmes-zh.html">项目</a><a href="advisory-zh.html">顾问</a><a href="contact-zh.html">联系</a></div>
+    </div>
+    <div><span>© <span id="year"></span> Berlin Art Office</span></div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el=> io.observe(el));
+</script>
+</body>
+</html>

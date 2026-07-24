@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programmes — Berlin Art Office</title>
+<meta name="description" content="BAO develops programmes connecting artists, students, collectors and cultural professionals through direct engagement with contemporary art.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">Berlin Art Office</a>
+    <nav class="navlinks">
+      <a href="about.html">About</a>
+      <a href="artists.html">Artists</a>
+      <a href="collections.html">Collections</a>
+      <a href="programmes.html" class="active">Programmes</a>
+      <a href="advisory.html">Advisory</a>
+      <a href="contact.html">Contact</a>
+      <a href="programmes-zh.html" class="lang-toggle">中文</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Programmes</span>
+    <h1>International <em>programmes.</em></h1>
+    <p class="lede">BAO develops programmes connecting artists, students, collectors and cultural professionals through direct engagement with contemporary art. The programmes combine artistic access, professional knowledge, cultural exchange and carefully organised local experiences.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">BAO Artist Residency</span>
+    <h2 style="max-width:22ch;">Berlin residency <em>programme.</em></h2>
+    <div class="prose" style="margin-top:24px;">
+      <p class="muted">The BAO Artist Residency supports artistic research, production and international exchange in Berlin. Each annual cycle is designed for a small group of up to three artists, allowing the programme to remain focused, flexible and responsive to individual practices.</p>
+      <p class="muted">The residency provides artists with opportunities to engage with Berlin's artistic ecosystem through studio work, professional meetings, museum and gallery visits, conversations with curators and artists, and public or private presentations.</p>
+    </div>
+
+    <div class="two-col" style="margin-top:36px;">
+      <div>
+        <span class="eyebrow" style="margin-bottom:6px;">Annual Format</span>
+        <p style="font-size:15.5px; color:var(--grey); font-weight:300;">Up to three selected artists</p>
+      </div>
+      <div>
+        <span class="eyebrow" style="margin-bottom:6px;">Proposed Period</span>
+        <p style="font-size:15.5px; color:var(--grey); font-weight:300;">Completed before or during Berlin's major autumn art season, with activities connected where appropriate to Berlin Art Week and the surrounding gallery programme.</p>
+      </div>
+    </div>
+
+    <div class="two-col" style="margin-top:36px;">
+      <div>
+        <span class="eyebrow" style="margin-bottom:10px;">Programme May Include</span>
+        <ul class="plain" style="columns:1;">
+          <li>Studio and working space</li>
+          <li>Research support</li>
+          <li>Artist and curator meetings</li>
+          <li>Museum and gallery visits</li>
+          <li>Production coordination</li>
+          <li>Open studio or project presentation</li>
+          <li>Documentation and communication</li>
+          <li>Artwork presentation through BAO, subject to agreement</li>
+        </ul>
+      </div>
+      <div>
+        <span class="eyebrow" style="margin-bottom:10px;">Residency Outcomes</span>
+        <p style="font-size:14.5px; color:var(--grey); font-weight:300; margin-bottom:12px;">The residency does not require every artist to produce a finished exhibition. Possible outcomes may include:</p>
+        <ul class="plain" style="columns:1;">
+          <li>New artworks</li>
+          <li>Research presentations</li>
+          <li>Open studios</li>
+          <li>Artist talks</li>
+          <li>Publications</li>
+          <li>Video documentation</li>
+          <li>Future exhibition proposals</li>
+          <li>Selected works presented through BAO</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft reveal">
+  <div class="wrap">
+    <span class="eyebrow">BAO Art Study Programme</span>
+    <h2 style="max-width:24ch;">Experiencing contemporary art <em>in Europe.</em></h2>
+    <p class="prose muted" style="margin-top:20px;">BAO develops tailored international study programmes for students, young artists, collectors, educators, institutions and cultural professionals — providing structured access to contemporary art beyond conventional cultural tourism.</p>
+
+    <div class="checklist" style="margin-top:36px;">
+      <div class="check-item">
+        <span class="code">Berlin Programme</span>
+        <h3>Contemporary Art Ecosystem</h3>
+        <p>A curated introduction to Berlin's contemporary art scene — museum and institutional visits, commercial and independent gallery visits, artist studio visits, private collection visits, curator and artist conversations, Berlin Art Week and Gallery Weekend programmes, seminars and group discussions.</p>
+      </div>
+      <div class="check-item">
+        <span class="code">Student &amp; University</span>
+        <h3>Academic Programmes</h3>
+        <p>Designed for art students, researchers and educational institutions — art-school visits, artist studios, portfolio discussions, curatorial seminars, institutional tours, professional development sessions, and moving-image and documentary workshops.</p>
+      </div>
+      <div class="check-item">
+        <span class="code">Collector Programmes</span>
+        <h3>Deeper Engagement</h3>
+        <p>Designed for collectors seeking deeper engagement with European contemporary art — private studio visits, gallery meetings, museum exhibitions, art-fair visits, collection introductions, artist research and acquisition advisory.</p>
+      </div>
+    </div>
+
+    <p class="prose muted" style="margin-top:36px;">Each programme is developed according to the participants' interests, experience, schedule and budget. BAO can organise short visits, intensive one-week programmes or longer research itineraries in Berlin and other European cities.</p>
+    <a class="btn solid" href="contact.html">Enquire about a programme →</a>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="footer-grid">
+    <div class="footer-cols">
+      <div><span>Berlin Art Office</span><span>Berlin — Beijing</span></div>
+      <div><a href="about.html">About</a><a href="artists.html">Artists</a><a href="collections.html">Collections</a></div>
+      <div><a href="programmes.html">Programmes</a><a href="advisory.html">Advisory</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div><span>© <span id="year"></span> Berlin Art Office</span></div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el=> io.observe(el));
+</script>
+</body>
+</html>

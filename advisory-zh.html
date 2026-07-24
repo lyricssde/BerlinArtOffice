@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>顾问 — Berlin Art Office</title>
+<meta name="description" content="BAO 为收藏家、机构、教育组织与文化合作伙伴提供专业的当代艺术顾问服务。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index-zh.html" class="logo">Berlin Art Office</a>
+    <nav class="navlinks">
+      <a href="about-zh.html">关于</a>
+      <a href="artists-zh.html">艺术家</a>
+      <a href="collections-zh.html">藏品</a>
+      <a href="programmes-zh.html">项目</a>
+      <a href="advisory-zh.html" class="active">顾问</a>
+      <a href="contact-zh.html">联系</a>
+      <a href="advisory.html" class="lang-toggle">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">顾问服务</span>
+    <h1>策展专业能力与<em>艺术顾问。</em></h1>
+    <p class="lede">BAO 为接触当代艺术的收藏家、机构、教育组织与文化合作伙伴提供专业指导。结合策展知识、国际人脉网络与文化制作经验,BAO 从最初的研究与接触阶段,一路陪伴客户走到收购、展览与长期文化项目。</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="checklist">
+      <div class="check-item">
+        <span class="code">研究</span>
+        <h3>艺术家研究与发掘</h3>
+        <p>BAO 根据每位客户的兴趣与目标,识别并研究相应的艺术家——艺术家推荐、创作与展览研究、工作室拜访、市场与机构背景分析、艺术家与画廊引荐,以及新锐艺术家研究。</p>
+      </div>
+      <div class="check-item">
+        <span class="code">收藏</span>
+        <h3>收藏发展</h3>
+        <p>BAO 为私人及机构收藏家提供建立完整、连贯的当代艺术收藏的建议——收藏策略、作品推荐、收购建议、收藏梳理、艺术家研究、收藏文档整理与长期发展规划。BAO 不提供任何财务担保或投资回报承诺,所有建议均基于艺术质量、语境、来源、相关性与收藏家自身目标。</p>
+      </div>
+      <div class="check-item">
+        <span class="code">机构</span>
+        <h3>展览与机构顾问</h3>
+        <p>BAO 与美术馆、文化机构、大学、企业与私人组织合作,共同开发展览与艺术项目——项目战略、展览概念开发、艺术家甄选、国际艺术家沟通、机构合作、策展与制作协调,以及巡展开发。</p>
+      </div>
+      <div class="check-item">
+        <span class="code">体验</span>
+        <h3>国际艺术体验</h3>
+        <p>BAO 为个人、收藏家、机构与专业团体量身打造文化体验——工作室拜访、美术馆与画廊行程、艺博会项目、私人收藏参访、策展人会面、艺术家对谈,以及柏林与欧洲艺术项目。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft reveal">
+  <div class="wrap">
+    <span class="eyebrow">我们的合作对象</span>
+    <ul class="plain" style="margin-top:6px;">
+      <li>私人收藏家</li>
+      <li>美术馆与艺术机构</li>
+      <li>大学与艺术院校</li>
+      <li>基金会</li>
+      <li>企业文化项目</li>
+      <li>艺术家与工作室</li>
+      <li>文化与教育团体</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">开始对话</span>
+    <h2 style="max-width:26ch; margin-bottom:24px;">无论你正处于<em>哪个阶段。</em></h2>
+    <p class="prose muted">无论你正在筹划一场展览、建立一个收藏体系、组织一个国际项目,还是希望接触艺术家与相关机构,BAO 都欢迎你在早期阶段就与我们展开对话。</p>
+    <a class="btn solid" href="contact-zh.html">联系 BAO →</a>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="footer-grid">
+    <div class="footer-cols">
+      <div><span>Berlin Art Office</span><span>柏林 — 北京</span></div>
+      <div><a href="about-zh.html">关于</a><a href="artists-zh.html">艺术家</a><a href="collections-zh.html">藏品</a></div>
+      <div><a href="programmes-zh.html">项目</a><a href="advisory-zh.html">顾问</a><a href="contact-zh.html">联系</a></div>
+    </div>
+    <div><span>© <span id="year"></span> Berlin Art Office</span></div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el=> io.observe(el));
+</script>
+</body>
+</html>

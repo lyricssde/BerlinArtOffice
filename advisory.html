@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advisory — Berlin Art Office</title>
+<meta name="description" content="BAO provides professional guidance for collectors, institutions, educational organisations and cultural partners engaging with contemporary art.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">Berlin Art Office</a>
+    <nav class="navlinks">
+      <a href="about.html">About</a>
+      <a href="artists.html">Artists</a>
+      <a href="collections.html">Collections</a>
+      <a href="programmes.html">Programmes</a>
+      <a href="advisory.html" class="active">Advisory</a>
+      <a href="contact.html">Contact</a>
+      <a href="advisory-zh.html" class="lang-toggle">中文</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Advisory</span>
+    <h1>Curatorial expertise &amp; <em>art advisory.</em></h1>
+    <p class="lede">BAO provides professional guidance for collectors, institutions, educational organisations and cultural partners engaging with contemporary art. Combining curatorial knowledge, international networks and experience in cultural production, BAO supports clients from early research and first encounters through acquisitions, exhibitions and long-term cultural projects.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="checklist">
+      <div class="check-item">
+        <span class="code">Research</span>
+        <h3>Artist Research &amp; Discovery</h3>
+        <p>BAO identifies and researches artists according to the interests and objectives of each client — artist recommendations, practice and exhibition research, studio visits, market and institutional context, introductions to artists and galleries, and emerging-artist research.</p>
+      </div>
+      <div class="check-item">
+        <span class="code">Collecting</span>
+        <h3>Collection Development</h3>
+        <p>BAO advises private and institutional collectors on the development of thoughtful and coherent contemporary art collections — collection strategy, artwork recommendations, acquisition advice, collection reviews, artist research, documentation and long-term development planning. BAO does not offer financial guarantees or investment-return promises; advice is based on artistic quality, context, provenance, relevance and the collector's objectives.</p>
+      </div>
+      <div class="check-item">
+        <span class="code">Institutions</span>
+        <h3>Exhibition &amp; Institutional Advisory</h3>
+        <p>BAO works with museums, cultural institutions, universities, companies and private organisations on the development of exhibitions and artistic programmes — project strategy, exhibition concept development, artist selection, international artist communication, institutional partnerships, curatorial and production coordination, and touring exhibition development.</p>
+      </div>
+      <div class="check-item">
+        <span class="code">Experiences</span>
+        <h3>International Art Experiences</h3>
+        <p>BAO creates tailored cultural experiences for individuals, collectors, institutions and professional groups — studio visits, museum and gallery itineraries, art-fair programmes, private collection visits, curator meetings, artist conversations, and Berlin and European art programmes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft reveal">
+  <div class="wrap">
+    <span class="eyebrow">Who We Work With</span>
+    <ul class="plain" style="margin-top:6px;">
+      <li>Private collectors</li>
+      <li>Museums and art institutions</li>
+      <li>Universities and art schools</li>
+      <li>Foundations</li>
+      <li>Corporate cultural programmes</li>
+      <li>Artists and studios</li>
+      <li>Cultural and educational groups</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Start a Conversation</span>
+    <h2 style="max-width:26ch; margin-bottom:24px;">Wherever you are <em>in the process.</em></h2>
+    <p class="prose muted">Whether you are developing an exhibition, building a collection, organising an international programme or seeking access to artists and institutions, BAO welcomes conversations at an early stage.</p>
+    <a class="btn solid" href="contact.html">Contact BAO →</a>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="footer-grid">
+    <div class="footer-cols">
+      <div><span>Berlin Art Office</span><span>Berlin — Beijing</span></div>
+      <div><a href="about.html">About</a><a href="artists.html">Artists</a><a href="collections.html">Collections</a></div>
+      <div><a href="programmes.html">Programmes</a><a href="advisory.html">Advisory</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div><span>© <span id="year"></span> Berlin Art Office</span></div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el=> io.observe(el));
+</script>
+</body>
+</html>
